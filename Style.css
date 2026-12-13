@@ -1,15 +1,5 @@
 /* ============================================================
    COINUP — FOGLIO DI STILE UNIFICATO
-   Unisce:
-   - playcss.css           (pagina gioco)
-   - Style.css             (home)
-   - fiere.css             (pagina "Fiere ed Eventi")
-   - archivvideogiochi.css (pagina "Archivio Videogiochi")
-   - Consoleatchivio.css   (pagina articolo + archivi giochi/console)
-
-   Supporta classi kebab-case (.nav-list) e BEM (.nav__list).
-   I conflitti di omonimia sono risolti con :has() o scoping
-   esplicito su un contenitore padre.
    ============================================================ */
 
 
@@ -39,8 +29,7 @@
   --color-subtitle: #e0e0e0;
   --color-placeholder-bg: #2a2145;
 
-  /* Cornice giallo-oliva attorno alle immagini dell'articolo
-     (era usata ma non definita — fix) */
+  /* */
 
 
   /* --- Colori pagina "Fiere ed Eventi" --- */
@@ -103,7 +92,7 @@ h1, h2, h3, h4, p { margin: 0; }
 
 
 /* ============================================================
-   3. UTILITÀ E CONTENITORI
+   3. UTILITY E CONTENITORI
    ============================================================ */
 .container {
   width: min(100% - 2 * var(--gutter), var(--container));
@@ -299,7 +288,7 @@ h1, h2, h3, h4, p { margin: 0; }
   color: var(--color-brand-gold);
 }
 
-/* --- Toggle hamburger (Style.css .menu-toggle-input) --- */
+/* --- Toggle hamburger --- */
 .menu-toggle-input {
   position: absolute;
   opacity: 0;
@@ -307,7 +296,7 @@ h1, h2, h3, h4, p { margin: 0; }
 }
 .menu-toggle { display: none; }
 
-/* --- Toggle hamburger (playcss .nav-check) --- */
+/* --- Toggle hamburger --- */
 .nav-toggle {
   display: grid;
   gap: 5px;
@@ -328,7 +317,7 @@ h1, h2, h3, h4, p { margin: 0; }
 .nav-check:checked + .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 .nav-check:focus-visible + .nav-toggle { outline: 2px solid var(--color-accent); outline-offset: 2px; }
 
-/* --- Menu a comparsa (playcss .menu) --- */
+/* --- Menu a comparsa --- */
 .menu {
   display: none;
   position: absolute;
@@ -356,7 +345,7 @@ h1, h2, h3, h4, p { margin: 0; }
 }
 .menu .nav-list a[aria-current="page"] { font-weight: 500; }
 
-/* --- Ricerca (playcss: dentro .menu) --- */
+/* --- Ricerca --- */
 .menu .search {
   display: flex;
   align-items: center;
@@ -390,7 +379,7 @@ h1, h2, h3, h4, p { margin: 0; }
   cursor: pointer;
 }
 
-/* --- Ricerca (Style.css: nel header) --- */
+/* --- Ricerca --- */
 .header-inner > .search {
   position: relative;
   width: 100%;
@@ -422,7 +411,7 @@ h1, h2, h3, h4, p { margin: 0; }
   cursor: pointer;
 }
 
-/* --- Ricerca archivio (bottone standalone) --- */
+/* --- Ricerca archivio --- */
 .header-container > .search-btn,
 .main-header .search-btn {
   background-color: transparent;
@@ -491,7 +480,7 @@ h1 {
 
 
 
-/* Variante banner home (attivata da .hero__title) */
+/* Variante banner home */
 .hero:has(.hero__title) {
   min-height: 380px;
   padding-top: 0;
@@ -519,13 +508,13 @@ background-image:
 
 
 .hero__title {
-  font-family: var(--font-pixel);   /* Press Start 2P, già definito nelle variabili */
+  font-family: var(--font-pixel);   /* Press Start 2P*/
   font-size: clamp(1rem, 3vw, 1.75rem);
   line-height: 1.6;
   max-width: 500px;
 }
 
-/* Variante pagina archivio (archivvideogiochi.css) */
+/* Variante pagina archivio */
 .hero-section {
   text-align: center;
   margin-bottom: 60px;
@@ -618,7 +607,7 @@ h2 + .text { margin-top: 0.5rem; }
 
 
 /* ============================================================
-   9. CARD GIOCHI (overlay)
+   9. CARD GIOCHI
    ============================================================ */
 .card:has(.card__body) {
   display: block;
@@ -734,14 +723,14 @@ h2 + .text { margin-top: 0.5rem; }
   aspect-ratio: 1 / 1;
   background: #fff;
   border-radius: var(--radius);
-  overflow: hidden;          /* arrotonda anche l'immagine */
+  overflow: hidden;          /* */
 }
 
 .fair__img img {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: contain;       /* mostra il logo intero */
+  object-fit: contain;       /* */
 }
 
 .fair__title {
@@ -753,7 +742,7 @@ h2 + .text { margin-top: 0.5rem; }
 
 .fair__content p { font-size: 0.9rem; }
 
-/* su schermi piccoli torna in colonna */
+/* */
 @media (max-width: 600px) {
   .fair {
     grid-template-columns: 1fr;
@@ -776,7 +765,7 @@ h2 + .text { margin-top: 0.5rem; }
 
 
 /* ============================================================
-   11. BLOCCHI DI TESTO E SPLIT (playcss)
+   11. BLOCCHI DI TESTO E SPLIT
    ============================================================ */
 .split {
   display: grid;
@@ -805,7 +794,7 @@ h2 + .text { margin-top: 0.5rem; }
 
 
 /* ============================================================
-   12. CONTINUA A ESPLORARE (playcss)
+   12. CONTINUA A ESPLORARE
    ============================================================ */
 .explore {
   margin-top: var(--section-gap);
@@ -886,7 +875,7 @@ h2 + .text { margin-top: 0.5rem; }
 
 
 /* ============================================================
-   13. ARTICOLO (pagina gioco)
+   13. ARTICOLO
    ============================================================ */
 .article { margin-top: 3.5rem; }
 .article p { font-size: 1.2rem; max-width: none; }
@@ -919,9 +908,6 @@ h2 + .text { margin-top: 0.5rem; }
 
 /* ============================================================
    14. SCHEDE "ALTRI GIOCHI"
-   Due varianti distinte, differenziate dal contenitore:
-   - .game-list .game-card  → lista orizzontale (pagina gioco)
-   - .game-grid .game-card  → card quadrata bianca (archivio)
    ============================================================ */
 
 /* --- Variante lista orizzontale --- */
@@ -974,7 +960,7 @@ h2 + .text { margin-top: 0.5rem; }
   font-size: 0.8rem;
 }
 
-/* --- Variante archivio: card quadrata bianca --- */
+/* --- Variante archivio --- */
 .game-grid .game-card {
   background-color: var(--color-card-light);
   border-radius: var(--radius-lg);
@@ -1003,7 +989,7 @@ h2 + .text { margin-top: 0.5rem; }
    15. FOOTER
    ============================================================ */
 
-/* --- Footer semplice (home) --- */
+/* --- Footer semplice --- */
 .footer {
   margin-top: 64px;
   padding: 32px 0;
@@ -1022,7 +1008,7 @@ h2 + .text { margin-top: 0.5rem; }
   font-size: 0.85rem;
 }
 
-/* --- Footer esteso (playcss + Style.css + archivio) --- */
+/* --- Footer esteso --- */
 .site-footer {
   margin-top: 4rem;
   padding: 3.5rem 0 3rem;
@@ -1081,7 +1067,7 @@ h2 + .text { margin-top: 0.5rem; }
 }
 .footer-nav a:hover { color: var(--color-accent); }
 
-/* Footer con colonne (Style.css) */
+/* Footer con colonne */
 .footer-inner:has(.footer-col) {
   grid-template-columns: 1fr 1fr;
 }
@@ -1138,7 +1124,7 @@ h2 + .text { margin-top: 0.5rem; }
 .footer-col a { font-size: 0.9rem; }
 .footer-col a:hover { color: var(--color-accent); }
 
-/* --- Variante footer archivio (archivvideogiochi.css) --- */
+/* --- Variante footer archivio --- */
 .main-footer {
   background: var(--color-bg-footer);
   padding-block: 60px;
@@ -1209,7 +1195,7 @@ h2 + .text { margin-top: 0.5rem; }
 }
 .footer-list a:hover { color: var(--color-text); }
 
-/* --- Variante footer "pannello chiaro" (archivi.html / archivio-console.html) --- */
+/* --- Variante footer "pannello chiaro" --- */
 .site-footer--panel {
   background: #181a29;
   border-top: 1px solid rgba(255, 255, 255, 0.35);
@@ -1228,10 +1214,10 @@ h2 + .text { margin-top: 0.5rem; }
 
 
 /* ============================================================
-   16. VARIANTI BARRA DI RICERCA (pagine archivio)
+   16. VARIANTI BARRA DI RICERCA
    ============================================================ */
 
-/* Archivio giochi: riquadro blu scuro, testo bianco */
+/* Archivio giochi */
 .search-archivio input {
   background: #10124a;
   border-color: transparent;
@@ -1240,7 +1226,7 @@ h2 + .text { margin-top: 0.5rem; }
 .search-archivio input::placeholder { color: rgba(255, 255, 255, 0.85); }
 .search-archivio .search-btn { color: var(--color-text); }
 
-/* Archivio console: riquadro scuro, accento lilla */
+/* Archivio console*/
 .search-dark input {
   background: #151726;
   border-color: transparent;
@@ -1251,10 +1237,10 @@ h2 + .text { margin-top: 0.5rem; }
 
 
 /* ============================================================
-   17. PAGINA ARCHIVIO GIOCHI (archivi.html)
+   17. PAGINA ARCHIVIO GIOCHI
    ============================================================ */
 
-/* Titolo e sottotitolo centrati (condivisi con pagina archivio console) */
+/* Titolo e sottotitolo */
 .archive-intro {
   padding-top: 4rem;
   text-align: center;
@@ -1273,7 +1259,7 @@ h2 + .text { margin-top: 0.5rem; }
   line-height: 1.6;
 }
 
-/* Griglia 3 × 3 dei giochi */
+/* Griglia dei giochi */
 .archive-grid-section { margin-top: 4rem; }
 
 .archive-grid {
@@ -1284,7 +1270,7 @@ h2 + .text { margin-top: 0.5rem; }
   margin-inline: auto;
 }
 
-/* Quadrato bianco con immagine centrata */
+/**/
 .archive-card {
   display: flex;
   align-items: center;
@@ -1312,10 +1298,10 @@ h2 + .text { margin-top: 0.5rem; }
 
 
 /* ============================================================
-   18. PAGINA ARCHIVIO CONSOLE (archivio-console.html)
+   18. PAGINA ARCHIVIO CONSOLE
    ============================================================ */
 
-/* Sottotitolo in grassetto in questa pagina */
+/**/
 .page-console .archive-intro p {
   font-weight: 600;
   font-size: clamp(0.95rem, 1.8vw, 1.15rem);
@@ -1333,7 +1319,7 @@ h2 + .text { margin-top: 0.5rem; }
   text-align: center;
 }
 
-/* Elenco su 2 colonne: prima la colonna sinistra, poi la destra */
+/* Elenco su 2 colonne */
 .console-list {
   display: grid;
   grid-auto-flow: column;
@@ -1364,7 +1350,7 @@ h2 + .text { margin-top: 0.5rem; }
 
 
 /* ============================================================
-   19. PAGINA "FIERE ED EVENTI" (fiere.css)
+   19. PAGINA "FIERE ED EVENTI"
    ============================================================ */
 
 .page-hero {
@@ -1600,7 +1586,7 @@ main:has(.page-hero) { padding-bottom: 3rem; }
 @media (max-width: 640px) {
   :root { --gutter: 1rem; }
 
-  /* Hamburger Style.css (.menu-toggle-input) */
+  /**/
   .header-inner:has(.menu-toggle-input) {
     flex-wrap: wrap;
     gap: 12px;
@@ -1658,7 +1644,7 @@ main:has(.page-hero) { padding-bottom: 3rem; }
     border-bottom: 1px solid var(--color-border-soft);
   }
 
-  /* Header senza hamburger (playcss) */
+  /* Header senza hamburger */
   .header-inner:not(:has(.menu-toggle-input)) .nav {
     order: 3;
     width: 100%;
