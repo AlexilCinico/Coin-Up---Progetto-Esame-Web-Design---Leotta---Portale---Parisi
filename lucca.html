@@ -1,9 +1,21 @@
 <!DOCTYPE html>
 <!--
   =====================================================================
-  INDEX.HTML  –  Home del sito
+  INDEX.HTML  –  Home del sito di retro gaming (pagina "Lucca Comics")
   =====================================================================
- 
+  Come è organizzato il file (dall'alto verso il basso):
+    1. <head>     -> impostazioni della pagina, font e collegamento al CSS
+    2. <header>   -> logo + menu di navigazione + barra di ricerca
+    3. <main>     -> contenuto principale, diviso in sezioni:
+         3.1 Hero            (titolo grande, testo, immagine larga)
+         3.2 La fiera in breve (3 informazioni: Dove / Quando / Per chi)
+         3.3 Articolo        (titolo "La fiera più grande d'Europa!",
+                              "Che cosa puoi trovare", immagine,
+                              "Organizzazione")
+    4. <footer>   -> descrizione, link, social
+
+  Il CSS è in un UNICO file separato: style.css (stessa cartella di
+  questo file). Le immagini vanno nella cartella "img/".
 -->
 <html lang="it">
 
@@ -36,7 +48,7 @@
        ================================================================= -->
   <header class="site-header">
     <div class="container container--wide header-inner">
-      <a class="brand" href="#" aria-label="Coinup, vai alla home">
+      <a class="brand" href="index.html" aria-label="Coinup, vai alla home">
         <img src="pac.png" alt="" width="40" height="40">
         <span>Coinup</span>
       </a>
@@ -52,7 +64,7 @@
           <ul class="nav-list">
             <li><a href="index.html">Home</a></li>
             <li><a href="archivihtml.html">Giochi</a></li>
-            <li><a href="#">Console</a></li>
+            <li><a href="archivio-console.html">Console</a></li>
             <li><a href="fiere.html" aria-current="page">Fiere</a></li>
           </ul>
         </nav>

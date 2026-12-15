@@ -1,29 +1,31 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<link rel="stylesheet"href="Style.css">
+<link rel="stylesheet"href="style.css">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Archivio console | Coinup</title>
   <meta name="description" content="Un viaggio tra le console che hanno segnato la storia dei videogiochi: Playstation, Nintendo e Sega, modello per modello.">
 
-  <!-- FONT: Georama  -->
+  <!-- FONT: Georama (titoli) e Inter (testi) da Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alkalami&family=DM+Serif+Display:ital@0;1&family=Georama:ital,wght@0,100..900;1,100..900&family=Kameron:wght@400..700&display=swap" rel="stylesheet">
 
-  <!--  -->
-  <link rel="stylesheet" href="css/Style.css">
+  <!-- FOGLIO DI STILE: lo STESSO style.css delle altre pagine.
+       Gli stili di questa pagina sono nella sezione "14. PAGINA ARCHIVIO CONSOLE" -->
+  <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body class="page-console">
 
   <!-- ==========================================================
-       1. HEADER
+       1. HEADER: logo + menu (Giochi, Console, Fiere ed eventi) + ricerca
+       La pagina attuale ha aria-current="page" (voce evidenziata in lilla).
        ========================================================== -->
   <header class="site-header">
     <div class="container container--wide header-inner">
-      <a class="brand" href="#" aria-label="Coinup, vai alla home">
+      <a class="brand" href="index.html" aria-label="Coinup, vai alla home">
         <img src="pac.png" alt="" width="40" height="40">
         <span>Coinup</span>
       </a>
@@ -39,7 +41,7 @@
           <ul class="nav-list">
             <ul class="nav-list"><li><a href="index.html">Home</a></li>
             <li><a href="archivihtml.html">Giochi</a></li>
-            <li><a href="#">Console</a></li>
+            <li><a href="archivio-console.html">Console</a></li>
             <li><a href="fiere.html" aria-current="page">Fiere</a></li>
           </ul>
         </nav>
@@ -62,7 +64,7 @@
   <main>
 
     <!-- ========================================================
-         2a. TITOLO E SOTTOTITOLO 
+         2a. TITOLO E SOTTOTITOLO (centrati)
          ======================================================== -->
     <section class="archive-intro container" aria-labelledby="archive-title">
       <h1 id="archive-title">Archivio</h1>
@@ -70,7 +72,12 @@
     </section>
 
     <!-- ========================================================
-        
+         2b. ELENCHI DELLE CONSOLE PER MARCA
+         Ogni <section> ha un titolo (H2) e un elenco su 2 colonne:
+         le prime 3 voci vanno a sinistra, le altre 3 a destra.
+         - Cambia href="#" con il link della scheda della console
+         - Per aggiungere una console copia un <li>
+           (con 3 righe per colonna: modifica "repeat(3, auto)" nel CSS se ne aggiungi altre)
          ======================================================== -->
 
     <section class="console-group container" aria-labelledby="group-playstation">
@@ -113,9 +120,11 @@
 
 
   <!-- ==========================================================
-       3. FOOTER
+       3. FOOTER (con fascia di sfondo più chiara, come nel design)
+       La classe "site-footer--panel" attiva lo sfondo; toglila per averlo
+       trasparente come nella pagina Super Mario 64.
        ========================================================== -->
-<!-- ============  ============ -->
+<!-- ============ FOOTER (contenuti provvisori: dimmi cosa deve contenere) ============ -->
  <footer class="site-footer">
     <div class="container footer-inner">
 
