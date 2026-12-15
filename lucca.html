@@ -3,19 +3,6 @@
   =====================================================================
   INDEX.HTML  –  Home del sito di retro gaming (pagina "Lucca Comics")
   =====================================================================
-  Come è organizzato il file (dall'alto verso il basso):
-    1. <head>     -> impostazioni della pagina, font e collegamento al CSS
-    2. <header>   -> logo + menu di navigazione + barra di ricerca
-    3. <main>     -> contenuto principale, diviso in sezioni:
-         3.1 Hero            (titolo grande, testo, immagine larga)
-         3.2 La fiera in breve (3 informazioni: Dove / Quando / Per chi)
-         3.3 Articolo        (titolo "La fiera più grande d'Europa!",
-                              "Che cosa puoi trovare", immagine,
-                              "Organizzazione")
-    4. <footer>   -> descrizione, link, social
-
-  Il CSS è in un UNICO file separato: style.css (stessa cartella di
-  questo file). Le immagini vanno nella cartella "img/".
 -->
 <html lang="it">
 
@@ -39,12 +26,12 @@
 
 <body>
 
-  <!-- Link "salta al contenuto": aiuta chi naviga da tastiera. Si vede solo con il TAB -->
+  <!--  -->
 
 
   <!-- =================================================================
        HEADER
-       Sinistra: logo. Poi il menu. Accanto al menu: barra di ricerca.
+       
        ================================================================= -->
   <header class="site-header">
     <div class="container container--wide header-inner">
@@ -183,8 +170,7 @@
         <p class="footer-logo">Coin Up</p>
         <p class="footer-tagline">Il tuo punto di riferimento per scoprire la storia, i giochi e le console che hanno fatto la storia dei videogiochi</p>
 
-        <!-- SOCIAL: sostituisci ogni .social-icon con la tua icona SVG/immagine
-             (nel design: Facebook, Instagram, un quarto social, X) -->
+        <!-- SOCIAL -->
         <ul class="social-list">
           <li><a href="icona1.jpg" class="social-link" aria-label="Facebook"><span class="social-icon">f</span></a></li>
           <li><a href="#" class="social-link" aria-label="Instagram"><span class="social-icon">ig</span></a></li>
